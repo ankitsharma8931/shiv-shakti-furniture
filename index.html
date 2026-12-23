@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="hi">
 <head>
@@ -11,7 +12,9 @@
   <title>Shiv Shakti Furniture &amp; Engineering Works</title>
 
   <link rel="stylesheet" href="style.css">
-  <link rel="manifest" href="/manifest.json">
+
+  <!-- PWA Manifest -->
+  <link rel="manifest" href="./manifest.json">
 </head>
 
 <body>
@@ -436,8 +439,6 @@
 
   <!-- ================= CUSTOMER REQUESTS ================= -->
 
-  <!-- यह सेक्शन Login के बाद केवल Owner को दिखेगा -->
-
   <section
     id="customerRequestsPanel"
     class="section order-section"
@@ -469,8 +470,6 @@
 
 
   <!-- ================= STAFF LOGIN ================= -->
-
-  <!-- Login.js इस जगह अपना Login Panel जोड़ेगी -->
 
   <div id="staffLoginContainer"></div>
 
@@ -1007,16 +1006,29 @@
 
 <script src="login.js"></script>
 
+
+<!-- ================= PWA SERVICE WORKER ================= -->
+
 <script>
 if ("serviceWorker" in navigator) {
   window.addEventListener("load", () => {
-    navigator.serviceWorker.register("/pwabuilder-sw.js")
-      .then(() => console.log("Service Worker Registered"))
-      .catch(error => console.log("Service Worker Error:", error));
+
+    navigator.serviceWorker.register("./pwabuilder-sw.js", {
+      scope: "./"
+    })
+
+    .then(() => {
+      console.log("Service Worker Registered");
+    })
+
+    .catch(error => {
+      console.error("Service Worker Error:", error);
+    });
+
   });
 }
 </script>
-  
+
 
 </body>
 </html>
