@@ -1,14 +1,15 @@
+
 {
-  "background_color": "#ffffff",
-  "description": "शिव शक्ति फर्नीचर एंड इंजीनियरिंग वर्क्स, सेमरियाँ, कोचस, रोहतास, बिहार। बेड, सोफा, कुर्सी, टेबल, अलमारी और एल्युमिनियम का काम।\nFurniture, Sofa, Bed, Chair, Table, Almirah aur Aluminium Works",
-  "dir": "ltr",
-  "display": "standalone",
-  "name": "Shiv Shakti Furniture &amp; Engineering Works",
-  "orientation": "any",
-  "scope": "/",
+  "id": "./",
+  "name": "Shiv Shakti Furniture & Engineering Works",
   "short_name": "Shiv Shakti",
-  "start_url": "/",
-  "theme_color": "#17120f",
-  "id": "shiv-shakti-furniture",
-  "lang": "hi"
+  "description": "शिव शक्ति फर्नीचर एंड इंजीनियरिंग वर्क्स, सेमरियाँ, कोचस, रोहतास, बिहार। बेड, सोफा, कुर्सी, टेबल, अलमारी और एल्युमिनियम का काम। Furniture, Sofa, Bed, Chair, Table, Almirah aur Aluminium Works",
+  "lang": "hi",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#ffffff",
+  "theme_color": "#17120f"
 }
