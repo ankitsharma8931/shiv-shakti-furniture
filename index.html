@@ -1007,6 +1007,16 @@
 
 <script src="login.js"></script>
 
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("/pwabuilder-sw.js")
+      .then(() => console.log("Service Worker Registered"))
+      .catch(error => console.log("Service Worker Error:", error));
+  });
+}
+</script>
+  
 
 </body>
 </html>
