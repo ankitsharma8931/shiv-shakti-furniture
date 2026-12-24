@@ -31,19 +31,19 @@
     }
   ],
   "screenshots": [
-    {
-      "src": "./screenshots/mobile-home.jpeg",
-      "sizes": "694x1536",
-      "type": "image/jpeg",
-      "form_factor": "narrow",
-      "label": "Shiv Shakti Furniture mobile homepage"
-    },
-    {
-      "src": "./screenshots/desktop-home.jpg",
-      "sizes": "1536x745",
-      "type": "image/jpeg",
-      "form_factor": "wide",
-      "label": "Shiv Shakti Furniture desktop homepage"
+  {
+    "src": "./screenshots/mobile-home.jpeg",
+    "type": "image/jpeg",
+    "form_factor": "narrow",
+    "label": "Shiv Shakti Furniture mobile homepage"
+  },
+  {
+    "src": "./screenshots/desktop-home.jpg",
+    "type": "image/jpeg",
+    "form_factor": "wide",
+    "label": "Shiv Shakti Furniture desktop homepage"
+  }
+]
     }
   ]
 }
