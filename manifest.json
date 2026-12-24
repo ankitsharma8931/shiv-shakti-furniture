@@ -1,9 +1,8 @@
-
 {
   "id": "./",
   "name": "Shiv Shakti Furniture & Engineering Works",
   "short_name": "Shiv Shakti",
-  "description": "शिव शक्ति फर्नीचर एंड इंजीनियरिंग वर्क्स, सेमरियाँ, कोचस, रोहतास, बिहार। बेड, सोफा, कुर्सी, टेबल, अलमारी और एल्युमिनियम का काम। Furniture, Sofa, Bed, Chair, Table, Almirah aur Aluminium Works",
+  "description": "शिव शक्ति फर्नीचर एंड इंजीनियरिंग वर्क्स, सेमरियाँ, कोचस, रोहतास, बिहार। बेड, सोफा, कुर्सी, टेबल, अलमारी और एल्युमिनियम का काम।",
   "lang": "hi",
   "dir": "ltr",
   "start_url": "./",
@@ -12,6 +11,11 @@
   "orientation": "any",
   "background_color": "#ffffff",
   "theme_color": "#17120f",
+  "categories": [
+    "shopping",
+    "business",
+    "lifestyle"
+  ],
   "icons": [
     {
       "src": "./android/launchericon-192x192.png",
@@ -24,6 +28,22 @@
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "./screenshots/mobile-home.jpeg",
+      "sizes": "694x1536",
+      "type": "image/jpeg",
+      "form_factor": "narrow",
+      "label": "Shiv Shakti Furniture mobile homepage"
+    },
+    {
+      "src": "./screenshots/desktop-home.jpg",
+      "sizes": "1536x745",
+      "type": "image/jpeg",
+      "form_factor": "wide",
+      "label": "Shiv Shakti Furniture desktop homepage"
     }
   ]
 }
