@@ -33,17 +33,16 @@
   "screenshots": [
   {
     "src": "./screenshots/mobile-home.jpeg",
+    "sizes": "722x1599",
     "type": "image/jpeg",
     "form_factor": "narrow",
     "label": "Shiv Shakti Furniture mobile homepage"
   },
   {
     "src": "./screenshots/desktop-home.jpg",
+    "sizes": "1897x921",
     "type": "image/jpeg",
     "form_factor": "wide",
     "label": "Shiv Shakti Furniture desktop homepage"
   }
 ]
-    }
-  ]
-}
